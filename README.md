@@ -1,124 +1,154 @@
 # ⚡ SANDEEP MISHRA
 
-### `Minecraft Developer • Server Administrator • Software Enthusiast`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:243B80,100:5865F2&height=220&section=header&text=SANDEEP%20MISHRA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD%20%E2%80%A2%20CREATE%20%E2%80%A2%20EXPLORE&descSize=16&descAlignY=60" width="100%"/>
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=6C8CFF&center=true&vCenter=true&width=700&lines=Minecraft+Plugin+Developer+%28In+Progress%29;Minecraft+Mod+Developer+%28In+Progress%29;Minecraft+Server+Administrator;Building+Things+Beyond+The+Game.;Code.+Create.+Manage.+Repeat." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=6C8CFF&center=true&vCenter=true&width=750&lines=Minecraft+Plugin+Developer+%7C+In+Progress;Minecraft+Mod+Developer+%7C+In+Progress;Minecraft+Server+Administrator;Computer+Science+Student+%7C+Year+2;Building+Things+Beyond+The+Game.;Code.+Create.+Manage.+Repeat."/>
 </p>
 
 <p align="center">
   <a href="https://specxy.net">
-    <img src="https://img.shields.io/badge/WEBSITE-specxy.net-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/🌐_WEBSITE-SPECXY.NET-5865F2?style=for-the-badge"/>
   </a>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-2ea44f?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FOCUS-MINECRAFT%20DEVELOPMENT-6C8CFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-2ea44f?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/FOCUS-MINECRAFT-6C8CFF?style=for-the-badge"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 ABOUT ME
 
-Hey! I'm **Sandeep**, a 2nd-year Computer Science student, Minecraft enthusiast, aspiring developer, and server administrator.
+```yaml
+name: Sandeep Mishra
+education: Computer Science Student
+year: 2nd Year
 
-I enjoy working behind the scenes of games just as much as playing them. From developing Minecraft plugins and exploring mod development to managing servers, configuring environments, and experimenting with custom systems.
+roles:
+  - Minecraft Plugin Developer (In Progress)
+  - Minecraft Mod Developer (In Progress)
+  - Minecraft Server Administrator
+  - Software Development Enthusiast
 
-I believe gaming and programming are two sides of the same creative process.
+interests:
+  - Minecraft Development
+  - Server Management
+  - AI & Automation
+  - Gaming & Esports
+  - Desktop Applications
 
-- 🎓 2nd-year Computer Science student.
-- ⛏️ Minecraft Plugin Developer (In Progress).
-- 🧩 Minecraft Mod Developer (In Progress).
-- 🖥️ Minecraft Server Management & Administration.
-- 🌐 Working on my own web presence: [specxy.net](https://specxy.net).
-- 💻 Exploring software and desktop application development.
-- 🤖 Interested in AI, automation, and personal AI systems.
-- 🎮 Gaming, competitive gameplay, and esports enthusiast.
+website: https://specxy.net
+```
+
+Hey! I'm Sandeep. I enjoy exploring technology, developing things, managing game environments, and turning random ideas into actual projects.
+
+For me, programming isn't just about writing code. It's about understanding how things work and creating something interesting with them.
 
 ---
 
-## ⛏️ Minecraft Development
+## ⛏️ MINECRAFT DEVELOPMENT
 
-Minecraft isn't just a game for me. It's an entire ecosystem to explore, customize, and build upon.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=55DD88&center=true&vCenter=true&width=600&lines=Creating+more+than+just+Minecraft+worlds...;Developing+plugins+and+exploring+mods...;Building+better+multiplayer+experiences..." />
+</p>
 
-**My development interests:**
+My primary development interest revolves around the Minecraft ecosystem.
+
+**What I'm exploring:**
 
 - 🔌 Custom Minecraft plugin development.
-- 🧩 Minecraft mod development (learning phase).
+- 🧩 Minecraft mod development.
 - ⚙️ Server configuration and optimization.
-- 🛡️ Permissions, moderation, and server security.
+- 🛡️ Permissions and moderation systems.
 - 🌍 Multiplayer server management.
-- 🎮 Custom gameplay mechanics and features.
+- 🎮 Custom gameplay mechanics.
 - 🔧 Plugin integration and compatibility.
-- 🗃️ Server backups, maintenance, and administration.
+- 🗃️ Backups, maintenance and administration.
 
-**Current focus:** Learning to build custom Minecraft experiences rather than simply installing existing ones.
+**Current mission:** Learn, experiment, and eventually develop my own Minecraft plugins and mods.
 
 ---
 
-## 🖥️ Server Administration
+## 🖥️ SERVER ADMINISTRATION
 
-I enjoy the technical side of running multiplayer environments.
+I enjoy the technical side of multiplayer environments just as much as playing the games.
 
-Things I'm interested in managing and developing:
-
-- Minecraft server setup and configuration.
+- Server setup and configuration.
 - Plugin installation and management.
-- Server performance and optimization.
-- Player permissions and moderation systems.
-- Automated backups and maintenance.
-- Community management and administration.
-- Custom gameplay experiences.
+- Performance optimization.
+- Permissions and player management.
+- Automated backups.
+- Server maintenance.
+- Community management.
 
-The goal is to build stable, organized, and enjoyable multiplayer environments.
+**The goal:** Stable servers, smooth gameplay, and a great player experience.
 
 ---
 
-## 🌐 My Website
-
-### [SPECXY.NET](https://specxy.net)
-
-My working domain and web presence.
+## 🌐 SPECXY.NET
 
 <p align="center">
   <a href="https://specxy.net">
-    <img src="https://img.shields.io/badge/VISIT-SPECXY.NET-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B80&height=110&section=header&text=SPECXY.NET&fontSize=38&fontColor=ffffff&animation=fadeIn"/>
   </a>
 </p>
 
-A space associated with my projects, development work, and digital experiments.
+<p align="center">
+  <b>My working domain and web presence.</b>
+  <br/>
+  A space for my projects, development work, and digital experiments.
+  <br/><br/>
+  <a href="https://specxy.net">
+    <img src="https://img.shields.io/badge/EXPLORE%20WEBSITE-SPECXY.NET-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 🚀 Other Projects & Interests
+## 🚀 PROJECT SHOWCASE
 
-### 🐦 Project RAVEN
+### 🐦 PROJECT RAVEN
 
-My personal AI assistant project.
+`PERSONAL AI ECOSYSTEM`
 
-A modular, cross-platform AI ecosystem designed around Python, Tauri, React, automation, persistent memory, and safe operating-system interaction.
+A modular, cross-platform personal AI assistant designed to interact with operating systems, automate workflows, and provide a unified assistant experience.
 
-### 💻 Software Development
+**Core technologies:**
+- Python
+- Tauri
+- React
+- SQLite
+- WebSockets
+- JSON-RPC
+
+*Not just another chatbot. A personal AI system.*
+
+### 🧪 OTHER EXPERIMENTS
 
 - Desktop applications.
-- Python-based utilities.
-- React applications.
+- Python utilities.
 - System automation.
 - Windows and Linux customization.
 - Lightweight developer tools.
-
-### 🎮 Gaming & Esports
-
-Gaming is a big part of my world.
-
-I enjoy competitive multiplayer games, tactical gameplay, team coordination, game mechanics, and exploring the esports ecosystem.
-
-I also enjoy experimenting with gaming environments, configurations, and performance optimization.
+- Gaming-related projects.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🎮 BEYOND DEVELOPMENT
+
+Gaming is another big part of my world.
+
+I'm interested in competitive gaming, esports, multiplayer experiences, tactical gameplay, game mechanics, and gaming communities.
+
+I also enjoy exploring the technical side of gaming, from server infrastructure to system optimization.
+
+---
+
+## 🛠️ TECHNOLOGIES & TOOLS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tauri,git,github,vscode,idea,linux,windows" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tauri,git,github,vscode,idea,linux,windows&theme=dark"/>
 </p>
 
 **Currently exploring:**
@@ -126,24 +156,25 @@ I also enjoy experimenting with gaming environments, configurations, and perform
 - Java and Minecraft plugin development.
 - Minecraft modding frameworks.
 - Python and automation.
-- React and desktop application development.
-- Linux and system administration.
-- Server management and configuration.
+- React and desktop development.
+- Linux and server administration.
 
 ---
 
-## 🌌 My Philosophy
+## 🌌 MY PHILOSOPHY
 
-I don't just want to play with technology. I want to understand it, modify it, and create something of my own.
+I don't just want to play with technology.
 
-Whether it's developing a Minecraft plugin, experimenting with mods, managing a server, building an AI assistant, or creating software, I'm always looking for something new to explore.
+I want to understand it, modify it, experiment with it, and eventually create something of my own.
 
-Still learning. Still experimenting. Still building.
+Whether it's a Minecraft plugin, a custom mod, a multiplayer server, or a personal AI assistant, there's always something new to build.
+
+**Still learning. Still experimenting. Still building.**
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=6C8CFF&center=true&vCenter=true&width=650&lines=BUILD+WORLDS.;WRITE+CODE.;BREAK+LIMITS.;REPEAT." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=6C8CFF&center=true&vCenter=true&width=650&lines=BUILD+WORLDS.;WRITE+CODE.;BREAK+LIMITS.;CREATE+SOMETHING+NEW."/>
 </p>
 
 <p align="center">
@@ -151,5 +182,9 @@ Still learning. Still experimenting. Still building.
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my corner of GitHub. See you in the next commit! 🚀</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:243B80,100:090A1A&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting. See you in the next commit! 🚀</i>
 </p>
