@@ -1,121 +1,136 @@
-# ᛋ SANDEEP MISHRA
+# SANDEEP MISHRA
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101610,50:26352B,100:101610&height=180&section=header&text=Sandeep%20Mishra&fontSize=42&fontColor=D8DED5&fontAlignY=42&desc=DEVELOPMENT%20%2F%20SYSTEMS%20%2F%20CREATION&descSize=12&descColor=A5B09F&descAlignY=65"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101811,100:263B2C&height=190&section=header&text=Sandeep%20Mishra&fontSize=54&fontColor=E9E9DD&fontAlignY=43&desc=CRAFTING%20DIGITAL%20WORLDS&descSize=13&descColor=B5C1AD&descAlignY=70&animation=fadeIn"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1600&color=A5B09F&center=true&vCenter=true&width=550&lines=Learning+the+craft+of+building.;Creating+worlds+through+code.;From+servers+to+software."/>
+  <i>Computer Science · Minecraft Development · Server Administration</i>
 </p>
 
 <p align="center">
   <a href="https://specxy.net">SPECXY.NET</a>
-  &nbsp; · &nbsp;
+  &nbsp; ◇ &nbsp;
   <a href="https://github.com/sandeep-mishra12">GITHUB</a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1800&color=A9B7A3&center=true&vCenter=true&width=600&lines=Building+systems%2C+one+idea+at+a+time.;Exploring+the+art+of+Minecraft+development.;Curiosity+is+the+beginning+of+creation."/>
 </p>
 
 ---
 
-### ᚠ / ABOUT
+<p align="center">
+  <sub>01 — THE PERSON BEHIND THE CODE</sub>
+</p>
 
-A Computer Science student in my second year, interested in software development, Minecraft infrastructure, and building digital experiences.
+### 𝑨 little about me
 
-I enjoy understanding systems, experimenting with technology, and turning ideas into functional projects.
+I'm **Sandeep**, a second-year Computer Science student with a passion for building, experimenting, and exploring technology.
 
-My primary focus is the Minecraft ecosystem — developing plugins, exploring mod development, and managing multiplayer servers.
+My interests lie at the intersection of software, gaming, and system administration. I particularly enjoy the technical world behind Minecraft — developing plugins, exploring modding, and managing multiplayer environments.
 
-```text
-LOCATION    /  DIGITAL SPACE
-EDUCATION   /  COMPUTER SCIENCE · YEAR 02
-FOCUS       /  MINECRAFT DEVELOPMENT
-ROLE        /  SERVER ADMINISTRATION
-STATUS      /  LEARNING · BUILDING · EXPLORING
-```
+I don't just enjoy using technology. I enjoy understanding what makes it work.
 
 ---
 
-### ᛟ / MINECRAFT
+<p align="center">
+  <sub>02 — THE CRAFT</sub>
+</p>
 
-**Beyond playing. Building the experience.**
+### 𝑴inecraft Development
 
-My interests within the Minecraft ecosystem:
+*Turning ideas into playable experiences.*
 
-- Plugin development — In Progress
-- Mod development — In Progress
-- Server administration and management
-- Server configuration and optimization
-- Custom gameplay mechanics
-- Permissions and moderation
-- Plugin integration and compatibility
-- Maintenance and infrastructure
+| Field | Focus |
+|:--|:--|
+| Plugin Development | Learning & building |
+| Mod Development | Currently exploring |
+| Server Administration | Configuration & management |
+| Optimization | Performance & stability |
+| Infrastructure | Maintenance & permissions |
 
-The objective is to move from configuring existing systems to creating my own.
+My goal is to move beyond configuring existing experiences and start creating my own.
 
 ---
 
-### ᚱ / PROJECTS
+<p align="center">
+  <sub>03 — SELECTED PROJECTS</sub>
+</p>
+
+### 𝑻hings I'm building
 
 **RAVEN**
 
-`PERSONAL AI ECOSYSTEM`
+`AI / AUTOMATION / SYSTEMS`
 
-A modular, cross-platform personal AI assistant.
-
-Built around the idea of connecting artificial intelligence with everyday system interaction, automation, and persistent memory.
+A personal, modular AI assistant designed to connect artificial intelligence with everyday operating-system interaction, automation, and persistent memory.
 
 **SPECXY.NET**
 
-`PERSONAL WEB DOMAIN`
+`WEB / DIGITAL PRESENCE`
 
-My working domain and digital presence for projects, development, and experiments.
+My working domain and digital home for projects, experiments, and development.
 
-[Visit Specxy ↗](https://specxy.net)
+<p align="center">
+  <a href="https://specxy.net">
+    <img src="https://img.shields.io/badge/EXPLORE-SPECXY.NET-354B3B?style=flat-square&labelColor=151D17"/>
+  </a>
+</p>
 
 **OTHER EXPERIMENTS**
 
-Desktop applications · Automation · System customization · Gaming utilities.
+Desktop applications, system utilities, automation, Linux customization, and gaming-related projects.
 
 ---
 
-### ᚦ / BEYOND THE CODE
+<p align="center">
+  <sub>04 — BEYOND THE WORKSPACE</sub>
+</p>
 
-Technology is only one side of my interests.
+### 𝑶ther interests
 
-I'm also drawn to:
-
-- Competitive gaming and esports.
-- Multiplayer communities and gaming infrastructure.
-- Game mechanics and customization.
-- Linux and operating systems.
+- Gaming and competitive esports.
+- Multiplayer communities and game infrastructure.
+- Minecraft worlds and custom experiences.
+- Operating systems and system customization.
 - Hardware and performance optimization.
 - Exploring new technologies.
 
 ---
 
-### ᛉ / TOOLS & TECHNOLOGIES
+<p align="center">
+  <sub>05 — THE TOOLKIT</sub>
+</p>
+
+### 𝑻echnologies & tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,git,github,linux,vscode,idea&theme=dark"/>
 </p>
 
-Currently exploring Java, Minecraft development frameworks, Python, React, Linux, and server administration.
+<p align="center">
+  <sub>Currently learning · Experimenting · Improving</sub>
+</p>
 
 ---
 
-### ᚷ / PERSONAL PHILOSOPHY
-
-> "What we build today becomes the foundation of what we create tomorrow."
-
-I don't believe in knowing everything.
-
-I believe in curiosity, experimentation, patience, and the willingness to start from zero.
-
-**Learn quietly. Build relentlessly. Leave something meaningful behind.**
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:26352B,50:172319,100:101610&height=110&section=footer"/>
+  <sub>06 — A PERSONAL PHILOSOPHY</sub>
 </p>
 
 <p align="center">
-  <sub>ᛋ &nbsp; BUILT WITH CURIOSITY · ROOTED IN CREATIVITY &nbsp; ᛋ</sub>
+  <i>"Create with curiosity. Build with purpose. Never stop exploring."</i>
+</p>
+
+<p align="center">
+  Still learning, still building, and always looking for the next idea worth bringing to life.
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:455D48,50:263B2C,100:101811&section=footer"/>
+</p>
+
+<p align="center">
+  <sub>MADE WITH CURIOSITY · SANDEEP MISHRA</sub>
 </p>
